@@ -1,0 +1,164 @@
+# Founder Content Agent — Profile Template
+# Copy this file and rename to {name}.yaml (e.g., jobright.yaml)
+# Fill in all sections. Fields marked [optional] can be left empty.
+
+# ============================================================
+# IDENTITY
+# ============================================================
+name: ""                    # Full name
+company: ""                 # Company name
+role: ""                    # e.g., "CEO & Co-founder"
+linkedin_url: ""            # LinkedIn profile URL
+twitter_handle: ""          # e.g., "@founder" [optional]
+website: ""                 # Product/company website
+
+# ============================================================
+# STORY & BACKGROUND
+# ============================================================
+story: |
+  # Paste or write the founder's background story here.
+  # Include: where they're from, education, career path,
+  # why they started this company, key milestones.
+  # The more specific and personal, the better the content.
+
+background_highlights:
+  - ""  # e.g., "Ex-Google engineer, 10 years in ML"
+  - ""  # e.g., "Immigrant founder, moved to US at 22"
+  - ""  # e.g., "Previously built and sold a SaaS startup"
+
+# ============================================================
+# PERSONA (人设)
+# ============================================================
+persona:
+  core_identity: ""         # 1 sentence: who they are in the audience's mind
+                            # e.g., "The no-BS AI hiring expert who actually built the tech"
+  archetype: ""             # e.g., "Technical founder", "Visionary CEO", "Builder-in-public"
+  differentiator: ""        # What makes them different from other founders in their space
+  values:
+    - ""                    # e.g., "Transparency over hype"
+    - ""                    # e.g., "Data-driven decisions"
+    - ""                    # e.g., "Immigrant hustle"
+  topics_of_authority:
+    - ""                    # Topics they can speak on with genuine credibility
+    - ""
+    - ""
+
+# ============================================================
+# PRODUCT
+# ============================================================
+product:
+  name: ""                  # Product name
+  one_liner: ""             # What it does in 1 sentence
+  value_props:
+    - ""                    # Key benefit 1
+    - ""                    # Key benefit 2
+    - ""                    # Key benefit 3
+  target_users: ""          # Who uses it
+  stage: ""                 # e.g., "Growth stage, 2M+ users"
+  key_metrics: ""           # [optional] e.g., "2M users, 500K MAU"
+  competitors: []           # [optional] Main competitors for context
+
+# ============================================================
+# TARGET AUDIENCE (for their social content)
+# ============================================================
+audience:
+  primary: ""               # e.g., "Job seekers aged 22-35, tech industry"
+  secondary: ""             # e.g., "HR professionals, recruiters" [optional]
+  pain_points:
+    - ""                    # What keeps the audience up at night
+    - ""
+  where_they_hang_out:
+    - ""                    # e.g., "LinkedIn", "r/cscareerquestions"
+    - ""
+
+# ============================================================
+# PLATFORM CONFIG
+# ============================================================
+platforms:
+  linkedin:
+    enabled: true
+    language: "en"          # "en", "zh", or "both"
+    frequency: "3x/week"    # Posting frequency target
+    content_focus: ""       # e.g., "Thought leadership + product insights"
+  twitter:
+    enabled: true
+    language: "en"
+    frequency: "daily"
+    content_focus: ""       # e.g., "Hot takes + industry commentary"
+  reddit:
+    enabled: false
+    language: "en"
+    frequency: "2x/week"
+    subreddits:             # Target subreddits
+      - ""
+    content_focus: ""       # e.g., "Helpful advice, not promotional"
+  xiaohongshu:
+    enabled: false
+    language: "zh"
+    frequency: "3x/week"
+    content_focus: ""       # e.g., "创业故事 + 产品分享"
+
+# ============================================================
+# TREND SOURCES
+# ============================================================
+trend_sources:
+  - "twitter"               # Monitor Twitter/X for industry trends
+  - "linkedin"              # Monitor LinkedIn trending posts
+  # Add any of: "reddit", "hackernews", "techcrunch", "producthunt",
+  # "xiaohongshu", "wechat", "36kr", or specific URLs
+
+vertical_keywords:          # Keywords to search for trends
+  - ""                      # e.g., "AI hiring"
+  - ""                      # e.g., "job search automation"
+  - ""                      # e.g., "recruitment tech"
+
+# ============================================================
+# CONTENT PILLARS
+# ============================================================
+content_pillars:
+  - name: ""                # e.g., "Product insights"
+    ratio: 30               # Percentage of content
+    description: ""         # What kind of posts fall here
+  - name: ""                # e.g., "Founder journey"
+    ratio: 25
+    description: ""
+  - name: ""                # e.g., "Industry hot takes"
+    ratio: 25
+    description: ""
+  - name: ""                # e.g., "Personal/lifestyle"
+    ratio: 20
+    description: ""
+
+# ============================================================
+# VOICE GUIDELINES
+# ============================================================
+voice:
+  tone: ""                  # e.g., "Confident but approachable, data-backed, occasionally witty"
+  sentence_style: ""        # e.g., "Short punchy sentences. Mix of storytelling and direct advice."
+  vocabulary: ""            # e.g., "Technical but accessible. No jargon without explanation."
+  avoid:
+    - ""                    # e.g., "Corporate buzzwords"
+    - ""                    # e.g., "Humble-bragging"
+    - ""                    # e.g., "Generic motivational quotes"
+  signature_phrases: []     # [optional] Phrases they naturally use
+  emoji_style: ""           # e.g., "Minimal — maybe 1-2 per post" or "Generous, conversational"
+
+# ============================================================
+# EXAMPLE POSTS
+# ============================================================
+# Paste 3-5 real or ideal example posts that capture their voice.
+# These are used for tone calibration.
+example_posts:
+  - platform: "linkedin"
+    text: |
+      [Paste an example post here]
+  - platform: "twitter"
+    text: |
+      [Paste an example post here]
+
+# ============================================================
+# NOTES
+# ============================================================
+notes: |
+  # Any additional context: upcoming launches, sensitive topics to avoid,
+  # current campaigns, seasonal content plans, etc.

@@ -1,0 +1,17 @@
+# Generated content (per-user, per-run)
+output/
+analytics/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Don't commit real founder configs (they contain personal info)
+# Uncomment the line below if you want to keep founder configs private:
+# founders/*.yaml
+# !founders/_template.yaml
